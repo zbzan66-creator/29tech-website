@@ -497,7 +497,7 @@ h1,h2,h3{color:var(--ink)}
 /* visible label on edited / concept images */
 .tph{position:relative;display:inline-block;max-width:100%;line-height:0}
 .tnote{position:absolute;right:12px;bottom:12px;line-height:1.4;background:rgba(11,23,48,.78);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:6px;letter-spacing:.02em}
-/* Aso factory plan timeline */
+/* plan timeline */
 .plan-tl{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
 .plan-tl li{background:var(--card,#F1F5FA);border:1px solid var(--cardl,#D9E3EE);border-radius:12px;padding:14px 14px 16px;border-top:4px solid var(--blue)}
 .plan-tl li b{display:block;color:var(--blue);font-size:14px;margin-bottom:6px}
@@ -1026,7 +1026,7 @@ div.pc-ph{cursor:default}
   .sfig .fig.cf.r43 .ph{aspect-ratio:16/9}   /* review: from 960 px down (was 680), so tablet photos are all 16:9 instead of 315 / 420 px in turn */
   .ikp .sfig .fig.cf.r43 .ph{aspect-ratio:4/3}
 }
-/* contact: the factory card shows a photo at the side (2026-11-20: the concept image aso-future-office with its label; was aso-now-sign) */
+/* contact: the factory card shows a photo at the side (2026-11-20: a concept image with its label; was concept image) */
 .addr-ph{margin:18px 0 0}
 .addr-ph img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:55% 50%;border-radius:12px;background:#13213f}
 .addr-ph figcaption{margin-top:8px;font-size:12px;line-height:1.5;color:var(--pale)}
@@ -1286,7 +1286,7 @@ div.pc-ph{cursor:default}
 .hk-cta h3{font-size:19px;font-weight:700}
 .hk-cta .btn-blue{margin-top:16px;display:inline-flex;align-items:center}
 /* 2026-11-20 hookup.html blueprint round: dark navy hero with a piping drawing behind the text (.hk-bg, no text inside),
-   a 4-step roadmap (horizontal from 901 px, vertical below), the schematic on the same grid, and the Aso concept image on company #network */
+   a 4-step roadmap (horizontal from 901 px, vertical below), the schematic on the same grid, and the concept image on company #network */
 .phero.hk-hero{position:relative;overflow:hidden;background:#0b1730;padding-bottom:84px}
 .hk-hero .hk-bg{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
 .hk-hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
@@ -1340,7 +1340,7 @@ div.pc-ph{cursor:default}
 /* the schematic on the same blueprint grid, sky lines with a soft glow underlay */
 .hkmap{background-color:#0b1730;background-image:linear-gradient(rgba(140,192,240,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(140,192,240,.07) 1px,transparent 1px);background-size:24px 24px;border:1px solid #1d3360}
 .hkmap .lg{stroke:var(--sky);stroke-width:15;stroke-opacity:.16;stroke-linecap:butt}
-/* company #network: the Aso site as our future Kumamoto base (concept image beside the factory panel) */
+/* company #network: concept figures (concept image beside the factory panel) */
 .g-7-5.fut{align-items:stretch;margin-top:4px}
 .g-7-5.fut>.panel.dark{display:flex;flex-direction:column;justify-content:center}
 .fut-p h4{margin:22px 0 12px;padding-top:18px;border-top:1px solid var(--dline);font-size:16px;color:#fff}
@@ -1348,7 +1348,7 @@ div.pc-ph{cursor:default}
 .fig.concept .ph{position:relative}
 .fig.concept .clabel{position:absolute;left:12px;top:12px;padding:5px 12px;border-radius:999px;background:rgba(20,36,71,.88);color:#fff;font-size:13px;font-weight:700;line-height:1.4;letter-spacing:.02em}
 @media (max-width:960px){.g-7-5.fut{grid-template-columns:minmax(0,1fr);gap:20px}}
-/* 2026-11-20 future round: concept images of our Kumamoto base (aso-future-front / aso-future-office). They contain no text, so every
+/* 2026-11-20 future round: concept images of our Kumamoto base (concept image / concept image). They contain no text, so every
    use carries the overlaid label (.clabel) and a caption saying it is the planned base */
 /* company #network: main image (7fr) and office image (5fr, the same height) side by side, the factory panel full width below them */
 .fut-ims{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:start;margin-top:4px}
